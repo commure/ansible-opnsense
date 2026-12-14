@@ -14,7 +14,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: commure-rops-4c8g
     timeout-minutes: 45
     environment: pr-test
 
